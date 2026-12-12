@@ -1,0 +1,11 @@
+﻿data/
+cache/
+outputs/
+models/
+submissions/
+review/
+tmp/
+.local/
+.venv/
+__pycache__/
+*.pyc
